@@ -4,18 +4,8 @@
 
 ## Código y ejecución de todos los experimentos
 
-**[Guía central de ejecución](EJECUTAR.md)**: incluye los pipelines de Agustín
-([Exp1](codigo/agustin/exp_01_imputacion/), [Exp2](codigo/agustin/exp_02_indicadores_missing/)
-y [E7](codigo/agustin/e7_ceros_gcp/)), el [código de Florencia](codigo/flor/) y el
-[código de Micaela](codigo/mica/). Son copias completas de los archivos publicados
-en commits fijos, disponibles dentro de esta carpeta sin inicializar submódulos.
-[Manifiesto de archivos y SHA256](codigo/MANIFIESTO.json).
-
-El análisis agregado puede reconstruirse sin datos bancarios. Para reentrenar se
-requiere el dataset original y el entorno de cada experimento; consultar la guía
-para los límites de reproducción exacta y las diferencias entre corridas históricas.
-
-Resultados publicados de Agustín, Micaela y Florencia: **26 combinaciones método/familia, 780 evaluaciones por semilla y 294 contrastes**. No se entrenaron modelos nuevos. Cada método conserva 30 semillas comunes; los controles repetidos se verificaron contra las métricas originales y se contaron una sola vez.
+**[Guía central de ejecución](EJECUTAR.md)**
+**26 combinaciones método/familia, 780 evaluaciones por semilla y 294 contrastes**. No se entrenaron modelos nuevos. Cada método conserva 30 semillas comunes; los controles repetidos se verificaron contra las métricas originales y se contaron una sola vez.
 
 ## Familias
 
