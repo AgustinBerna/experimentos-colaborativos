@@ -1,5 +1,11 @@
 # Procedencia
 
+Las copias completas de los archivos publicados están en [codigo/](codigo/), con
+repositorio, commit y hash por archivo en [MANIFIESTO.json](codigo/MANIFIESTO.json).
+Las instrucciones centrales están en [EJECUTAR.md](EJECUTAR.md). Estas copias son
+instantáneas de código y evidencia; no agregan nuevas corridas. Los commits de
+procedencia de resultados que figuran abajo se mantienen como referencia histórica.
+
 | Autoría | Fuente conservada en la cuenta | Commit de referencia |
 |---|---|---|
 | Agustín | [experimentos-colaborativos](https://github.com/AgustinBerna/experimentos-colaborativos) | e1807e2285109014778874c156ae46a0173854af |

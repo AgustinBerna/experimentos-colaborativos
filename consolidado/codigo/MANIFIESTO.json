@@ -1,0 +1,1372 @@
+{
+  "sources": [
+    {
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "source": "exp_01_imputacion",
+      "destination": "agustin/exp_01_imputacion"
+    },
+    {
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "source": "exp_02_indicadores_missing",
+      "destination": "agustin/exp_02_indicadores_missing"
+    },
+    {
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "source": "e7_ceros_gcp",
+      "destination": "agustin/e7_ceros_gcp"
+    },
+    {
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "source": "",
+      "destination": "mica"
+    },
+    {
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "source": "",
+      "destination": "flor"
+    }
+  ],
+  "files": [
+    {
+      "path": "agustin/exp_01_imputacion/01_auditar.py",
+      "source_path": "exp_01_imputacion/01_auditar.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "60b73e51fd5a06e7360437993b5ba3cb9a4a45e19b19b2d07866d57a7c5f7462"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/02_particionar.py",
+      "source_path": "exp_01_imputacion/02_particionar.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "5a0a1fb715cd7afe215bd2447d5bfe464e2add8fdccc9f8aa487f602c2bd5a9b"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/03_imputar_baseline.py",
+      "source_path": "exp_01_imputacion/03_imputar_baseline.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "05cd7cd164578f5e5c2dfca47c77a0f0dce49be8802aea010d3a257419814e20"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/03_imputar_miceforest.py",
+      "source_path": "exp_01_imputacion/03_imputar_miceforest.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "51c1f8fe6df6bd3abf47d9f5a3ee22050c11ae59703c549de422d8a23c1105c7"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/03_imputar_multivariada.py",
+      "source_path": "exp_01_imputacion/03_imputar_multivariada.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "c6569e4a015fa03ede0be2575075063f641b18ddab2214e255cd534b3fb18245"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/03_imputar_temporal.py",
+      "source_path": "exp_01_imputacion/03_imputar_temporal.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "60548e601e73df5691edf086037aee2e02ddf0e3f90e60608007def4abe87fd1"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/03_imputar_univariada.py",
+      "source_path": "exp_01_imputacion/03_imputar_univariada.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "7da0d04587d156f8d76ac06184c0b8af7bf3e6549bd94e39282228d803766f29"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/04_modelar_evaluar.py",
+      "source_path": "exp_01_imputacion/04_modelar_evaluar.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "f51a6fd90e9e2d8f5dd93b59af2304cca49d7cfb1e6f01615500d98b6303afcc"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/05_estado.py",
+      "source_path": "exp_01_imputacion/05_estado.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "f6e44be06851573513ec255950a8d74e82c4a05e79ba625ba739cb0c30e77df1"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/E7/config_origen.json",
+      "source_path": "exp_01_imputacion/E7/config_origen.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "e8c038623fa66ed285b14755bd92f7e1e0757713ea804265f9642e7b517eb7a8"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/E7/entorno_reproducible.txt",
+      "source_path": "exp_01_imputacion/E7/entorno_reproducible.txt",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "31751455be0b79dd62fc144413af3c3e40fcb49be9c926a53bc0d5a097fdbbfe"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/E7/final_fit_audit.json",
+      "source_path": "exp_01_imputacion/E7/final_fit_audit.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "2d46d73ffe397974d4e6c1037e1979ee8c30a6bf3265ec1fa13f426ac0ccef1f"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/E7/manifiesto_publicacion_anterior.json",
+      "source_path": "exp_01_imputacion/E7/manifiesto_publicacion_anterior.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "633cecabf5bc76cd3d4e665f29a9c0d910b74c271bc38bd3ed62b63622cd23b5"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/E7/run_identity.json",
+      "source_path": "exp_01_imputacion/E7/run_identity.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "4086d8cea470215197292e74ffe69cdce0dcf041c35c0db6af8b188ba4c333b4"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/E7/seleccion.json",
+      "source_path": "exp_01_imputacion/E7/seleccion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "be509e137eda82a75e983d2ffba19e8c608d8da4eaa9a605ce435016359e89d6"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/EJECUCION_PAQUETE.md",
+      "source_path": "exp_01_imputacion/EJECUCION_PAQUETE.md",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "99d02f57d250926ea396b0c730c3815692eb7ccf352dd3aae9ce985105c7c08b"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/README.md",
+      "source_path": "exp_01_imputacion/README.md",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "1f0964e35528588a96d36763f3627ebb8a8e09e3ae2b49642da7e49ea0b7e896"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/SHA256.json",
+      "source_path": "exp_01_imputacion/SHA256.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "182a6118d10ab385f313a20e5e42c12a1b6a1e30ec4a09bee9f6968603e757b1"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/config.json",
+      "source_path": "exp_01_imputacion/config.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "e8c038623fa66ed285b14755bd92f7e1e0757713ea804265f9642e7b517eb7a8"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/dashboard.R",
+      "source_path": "exp_01_imputacion/dashboard.R",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "c439c77710431821070bf0d03f357a08b395fcd385904431ba07586d91716e3c"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/install_r_packages.R",
+      "source_path": "exp_01_imputacion/install_r_packages.R",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "a75f397dcac1477a748fb10fbbc0bee49f9cab2b48df3257af8e3782f567b59b"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/requirements.txt",
+      "source_path": "exp_01_imputacion/requirements.txt",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "de523c30c0f8aacf124c7d49537f011beb0b3af5675d117c6c4deef6b95ef3ca"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/resultados/curvas_ensamble_test.csv",
+      "source_path": "exp_01_imputacion/resultados/curvas_ensamble_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "c2c94c99f4b4f5902975b9ce58f74ff97460f128ad87d279a91c08c15f8c33c1"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/resultados/curvas_por_semilla_test.csv",
+      "source_path": "exp_01_imputacion/resultados/curvas_por_semilla_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "6f4c9c196c8611e94ed217dcaedc8d4ef675fe7233a8c836920e04d742f29588"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/resultados/dashboard_comparativo.html",
+      "source_path": "exp_01_imputacion/resultados/dashboard_comparativo.html",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "8bb55a285cdfb8b4ae5df9e3face6503b753a16955787e61bc46a33020073e8f"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/resultados/manifiesto_publicacion.json",
+      "source_path": "exp_01_imputacion/resultados/manifiesto_publicacion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "faec6a17c8bfeb1627dcbf3419881dd5f4f174b0521b3dd8415b36977b73c306"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/resultados/metricas_por_semilla_test.csv",
+      "source_path": "exp_01_imputacion/resultados/metricas_por_semilla_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "7944add95a1cda2f378d2248bbdafc3e90a9d44d2d89a9d73132342d695e9821"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/resultados/porcentaje_na_train_test.csv",
+      "source_path": "exp_01_imputacion/resultados/porcentaje_na_train_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "40cf86300d26e1591f9d16a469aef292a2fea105ab7484009d8c11d982650614"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/resultados/resumen_dashboard.csv",
+      "source_path": "exp_01_imputacion/resultados/resumen_dashboard.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "39f65dba15e941c4473530b469f31e5928ad7a76a957e65e064b1e0a7c992959"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/resultados/resumen_ensamble_test.csv",
+      "source_path": "exp_01_imputacion/resultados/resumen_ensamble_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "38280550d6c3c7a96673c3f8e89f3223b71edff0cdc60a7c15cde215e5ef1bd9"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/run_identity.json",
+      "source_path": "exp_01_imputacion/run_identity.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "f9f755d274e21401fb0c403fdd329925c77a4c3432ae4ceb74730c20960bdcdd"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/run_pipeline.py",
+      "source_path": "exp_01_imputacion/run_pipeline.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "8fb6a1835e0295426352048c52829fd58c249954e05f85d9a81e8858832648e0"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/seleccion.json",
+      "source_path": "exp_01_imputacion/seleccion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "be509e137eda82a75e983d2ffba19e8c608d8da4eaa9a605ce435016359e89d6"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/src/fe_imputacion.py",
+      "source_path": "exp_01_imputacion/src/fe_imputacion.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "bc4923efebf936fd22e59ffb0c7c6e47f050c4be81be56506fdcde76418c5e0e"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/src/remote.py",
+      "source_path": "exp_01_imputacion/src/remote.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "11791770297bf06f58e9518041c97dc88141139c499c551a3ef9437201788e5d"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/tests/test_dashboard.py",
+      "source_path": "exp_01_imputacion/tests/test_dashboard.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "a2b8bcffb1201fc4525728ae8ab29d4143224dd3fa72ebbb41306da8d083f26c"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/tests/test_exclusion.py",
+      "source_path": "exp_01_imputacion/tests/test_exclusion.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "d2073b60e82529f3b5eec3ed8602c5e925ec2a7b8bfa767983dc7ee67c80916a"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/tests/test_imputadores.py",
+      "source_path": "exp_01_imputacion/tests/test_imputadores.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "9d91eba03adf96139b981d4d6fb309efecdbee434707a4e64e2e8b70df9b9940"
+    },
+    {
+      "path": "agustin/exp_01_imputacion/tests/test_model_flow.py",
+      "source_path": "exp_01_imputacion/tests/test_model_flow.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "b4ddbc43751ce090e1201a282425dab194227b4863f523b6b3c4a76ec14b7ca3"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/01_auditar.py",
+      "source_path": "exp_02_indicadores_missing/01_auditar.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "60b73e51fd5a06e7360437993b5ba3cb9a4a45e19b19b2d07866d57a7c5f7462"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/02_particionar.py",
+      "source_path": "exp_02_indicadores_missing/02_particionar.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "0525fe72f54fb2479873d30c6a4b7bebe43f7f29e9ed8dad3ea9dfe08b9ff276"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/03_imputar_baseline.py",
+      "source_path": "exp_02_indicadores_missing/03_imputar_baseline.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "05cd7cd164578f5e5c2dfca47c77a0f0dce49be8802aea010d3a257419814e20"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/03_imputar_miceforest.py",
+      "source_path": "exp_02_indicadores_missing/03_imputar_miceforest.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "51c1f8fe6df6bd3abf47d9f5a3ee22050c11ae59703c549de422d8a23c1105c7"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/03_imputar_multivariada.py",
+      "source_path": "exp_02_indicadores_missing/03_imputar_multivariada.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "c6569e4a015fa03ede0be2575075063f641b18ddab2214e255cd534b3fb18245"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/03_imputar_temporal.py",
+      "source_path": "exp_02_indicadores_missing/03_imputar_temporal.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "60548e601e73df5691edf086037aee2e02ddf0e3f90e60608007def4abe87fd1"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/03_imputar_univariada.py",
+      "source_path": "exp_02_indicadores_missing/03_imputar_univariada.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "bf9d3b3aa8774b65891372f926edd3404040e72cafd3d3f3c83e8c6dfdeb9ed2"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/04_modelar_evaluar.py",
+      "source_path": "exp_02_indicadores_missing/04_modelar_evaluar.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "46db4f1b7c88c9ebab0038b30a4eae14f955920f6491aec15362f47d91440570"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/05_estado.py",
+      "source_path": "exp_02_indicadores_missing/05_estado.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "f6e44be06851573513ec255950a8d74e82c4a05e79ba625ba739cb0c30e77df1"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E0/optimization/curva_ganancia_valid_e0.csv",
+      "source_path": "exp_02_indicadores_missing/E0/optimization/curva_ganancia_valid_e0.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "781f15f1cfb42a363fc6bfa8ffca5b70de390155eec17ef7a9f8cd8372f6ba9b"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E0/optimization/seleccion.json",
+      "source_path": "exp_02_indicadores_missing/E0/optimization/seleccion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "8950c2cd6806bf2becfe46ea5908ebbfc7ddb6967cd228c7a9fd15756325bf01"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E0/optimization/split_audit.json",
+      "source_path": "exp_02_indicadores_missing/E0/optimization/split_audit.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "cd979a8de074c96805aa61fc30f1999551a773fcd471523b0b2e8ce7a02b3b49"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E7/config_origen.json",
+      "source_path": "exp_02_indicadores_missing/E7/config_origen.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "7fbebaa389deb34511ea13f5402e1ef2ec416ef686fa99d2555fd0f1a2ab7f4c"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E7/entorno_reproducible.txt",
+      "source_path": "exp_02_indicadores_missing/E7/entorno_reproducible.txt",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "31751455be0b79dd62fc144413af3c3e40fcb49be9c926a53bc0d5a097fdbbfe"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E7/final_fit_audit.json",
+      "source_path": "exp_02_indicadores_missing/E7/final_fit_audit.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "6f26b67a42914bf8a58c09f58196b2c8c0db82ba5aa4f291325f4ce3ef25596b"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E7/manifiesto_publicacion_anterior.json",
+      "source_path": "exp_02_indicadores_missing/E7/manifiesto_publicacion_anterior.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "ca2cddd232cad6ed1631c1b0811111b3e333359d2d6c14657be6863b5379d57e"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E7/run_identity.json",
+      "source_path": "exp_02_indicadores_missing/E7/run_identity.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "54dfb3f578dbc22ed9939ace72449a7bad9c6c9f3ff184c75ad4799a473a04df"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/E7/seleccion.json",
+      "source_path": "exp_02_indicadores_missing/E7/seleccion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "8950c2cd6806bf2becfe46ea5908ebbfc7ddb6967cd228c7a9fd15756325bf01"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/EJECUCION_PAQUETE.md",
+      "source_path": "exp_02_indicadores_missing/EJECUCION_PAQUETE.md",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "a1fa8233c00f49eda7404dacb44fa38cfc0a89c5ca6dfe6dc734a62ef7bd5e57"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/README.md",
+      "source_path": "exp_02_indicadores_missing/README.md",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "bcd8208e9df8f9354015e3a692fbdc42599e3cf05a5c585ddde938c8c1dda1ca"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/SHA256.json",
+      "source_path": "exp_02_indicadores_missing/SHA256.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "a736979a8770ca9c91dba23f61c80f627ee787f868fadae76cca6112e12b5e26"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/SOURCE_MANIFEST.json",
+      "source_path": "exp_02_indicadores_missing/SOURCE_MANIFEST.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "509bdb28d11935594828404478a7478c6dbf7ae49da26d0cad8c4d22ef9d5b05"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/VALIDACION.json",
+      "source_path": "exp_02_indicadores_missing/VALIDACION.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "d329bc7369e56d96fd94a8b74aa36c519ddc093024c7414f580b0d85c1651c21"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/config.json",
+      "source_path": "exp_02_indicadores_missing/config.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "7fbebaa389deb34511ea13f5402e1ef2ec416ef686fa99d2555fd0f1a2ab7f4c"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/dashboard.R",
+      "source_path": "exp_02_indicadores_missing/dashboard.R",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "454b6a48883898046bbab7b2bb9764c7aa757eb6d2c8119c32a9b1d3a9c5f099"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/ejecutar_gcp.sh",
+      "source_path": "exp_02_indicadores_missing/ejecutar_gcp.sh",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "31da60f83b2b95031e041ba734a964e6cb38a4dbc5545d959c94b19e023b72ae"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/install_r_packages.R",
+      "source_path": "exp_02_indicadores_missing/install_r_packages.R",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "a75f397dcac1477a748fb10fbbc0bee49f9cab2b48df3257af8e3782f567b59b"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/partition/features_excluidas.json",
+      "source_path": "exp_02_indicadores_missing/partition/features_excluidas.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "5e15ecc61499da87d664af4746dcaca3c7850c469692463ca77ee23365e1e350"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/partition/indicadores_ausente.json",
+      "source_path": "exp_02_indicadores_missing/partition/indicadores_ausente.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "a82abc0be3275c7ddffab9f54bbc5fd1598163a040bb4b96701f099807cef45e"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/requirements.txt",
+      "source_path": "exp_02_indicadores_missing/requirements.txt",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "de523c30c0f8aacf124c7d49537f011beb0b3af5675d117c6c4deef6b95ef3ca"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/resultados/curvas_ensamble_test.csv",
+      "source_path": "exp_02_indicadores_missing/resultados/curvas_ensamble_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "73e35737cfb1d620a7203ed43bbb3d49c8f31f6378f1c4d1a3cba55723d95545"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/resultados/curvas_por_semilla_test.csv",
+      "source_path": "exp_02_indicadores_missing/resultados/curvas_por_semilla_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "18d2d8ab7d89e47b9b22261c7c899e07bbcf9b6f03ef6517ff8e5570db3cfccf"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/resultados/dashboard_comparativo.html",
+      "source_path": "exp_02_indicadores_missing/resultados/dashboard_comparativo.html",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "89bc9d65069690c61439f037d9af69d011b74fa0940d976780a9744bb4af8386"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/resultados/manifiesto_publicacion.json",
+      "source_path": "exp_02_indicadores_missing/resultados/manifiesto_publicacion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "27fa503d18fc796e92427e8dd5479a964ca5e35da1901a845b0683b6b1da6144"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/resultados/metricas_por_semilla_test.csv",
+      "source_path": "exp_02_indicadores_missing/resultados/metricas_por_semilla_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "77dba0b364520ebc0149d1b992dfa4d096d2f5f58a2fc0680c9b5a88d0a35b43"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/resultados/porcentaje_na_train_test.csv",
+      "source_path": "exp_02_indicadores_missing/resultados/porcentaje_na_train_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "40cf86300d26e1591f9d16a469aef292a2fea105ab7484009d8c11d982650614"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/resultados/resumen_dashboard.csv",
+      "source_path": "exp_02_indicadores_missing/resultados/resumen_dashboard.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "affab622ccb242f6413b24b70b3b1e8d5ca1f2d5b060bfaec39e2ed609953321"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/resultados/resumen_ensamble_test.csv",
+      "source_path": "exp_02_indicadores_missing/resultados/resumen_ensamble_test.csv",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "27d176588bea8cb53e4efcbaa752d43a449721f68614ac78a59528aa22b4995b"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/run_identity.json",
+      "source_path": "exp_02_indicadores_missing/run_identity.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "e330b5eca62d64cfb2d7ca1e49fb6206e5bc88bab3c7ee34cf90936e947b1724"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/run_pipeline.py",
+      "source_path": "exp_02_indicadores_missing/run_pipeline.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "75dbf80a5e150ac69411681171108b76c63d53d7658397ed8379e58d6c794e27"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/seleccion.json",
+      "source_path": "exp_02_indicadores_missing/seleccion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "8950c2cd6806bf2becfe46ea5908ebbfc7ddb6967cd228c7a9fd15756325bf01"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/seleccion_exp2_referencia.json",
+      "source_path": "exp_02_indicadores_missing/seleccion_exp2_referencia.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "0906121cbe47ecd3b8f7eb039e541d571f5f025ea0c5b5fe4db59373e84fdf49"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/src/fe_imputacion.py",
+      "source_path": "exp_02_indicadores_missing/src/fe_imputacion.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "c9594b80a8e701995d44b48020da07942a0cc4a4a09bc368d4562894e16b8e93"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/src/remote.py",
+      "source_path": "exp_02_indicadores_missing/src/remote.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "11791770297bf06f58e9518041c97dc88141139c499c551a3ef9437201788e5d"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/tests/test_indicator_lags.py",
+      "source_path": "exp_02_indicadores_missing/tests/test_indicator_lags.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "274ac8beb7170df37595cfee76071004b5e77de187db06a464813231102b2434"
+    },
+    {
+      "path": "agustin/exp_02_indicadores_missing/tests/test_optimization.py",
+      "source_path": "exp_02_indicadores_missing/tests/test_optimization.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "e6b55aab0f80fadd5c9c5c1ff17cbcef09dd6012e10d1f5f3d309dfbc8bf9f88"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/README.md",
+      "source_path": "e7_ceros_gcp/README.md",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "c99855c17c0bc4f3bdbc449572331629ac629bb5932175e6f2a99fae76dae438"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/SHA256.json",
+      "source_path": "e7_ceros_gcp/SHA256.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "cc6bb6172352004c52ba436a4de570fe955126b0eb0f981d875a0871fdd015eb"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/VERIFICACION.md",
+      "source_path": "e7_ceros_gcp/VERIFICACION.md",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "05c12f86987b7952ca74667ea1ce2979c0e3e9b0a91bf769cad23ae4735f1632"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/correr_e7.py",
+      "source_path": "e7_ceros_gcp/correr_e7.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "09a0b5cba1ed8817554eb70acc2dbe851ba80b8712243014e568e0b08c878467"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/dashboard.py",
+      "source_path": "e7_ceros_gcp/dashboard.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "e05039b2b128bf24d91cc4326d21c3e7e4e0032a116cc7c188642f309ce48fa3"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/dashboard_template.html",
+      "source_path": "e7_ceros_gcp/dashboard_template.html",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "f1d9038f42fb75cb82929fab67e717ddfd1b77c9939d508425cf26cfe32dae7f"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/metricas.py",
+      "source_path": "e7_ceros_gcp/metricas.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "4ca46ed8cef07d42cf027aacd0017d17940814ca7c59d2542c558b5c73e855c9"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/referencia/exp1/config.json",
+      "source_path": "e7_ceros_gcp/referencia/exp1/config.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "e8c038623fa66ed285b14755bd92f7e1e0757713ea804265f9642e7b517eb7a8"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/referencia/exp1/fe_imputacion.py",
+      "source_path": "e7_ceros_gcp/referencia/exp1/fe_imputacion.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "bc4923efebf936fd22e59ffb0c7c6e47f050c4be81be56506fdcde76418c5e0e"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/referencia/exp1/seleccion.json",
+      "source_path": "e7_ceros_gcp/referencia/exp1/seleccion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "be509e137eda82a75e983d2ffba19e8c608d8da4eaa9a605ce435016359e89d6"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/referencia/exp2/04_modelar_evaluar.py",
+      "source_path": "e7_ceros_gcp/referencia/exp2/04_modelar_evaluar.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "46db4f1b7c88c9ebab0038b30a4eae14f955920f6491aec15362f47d91440570"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/referencia/exp2/config.json",
+      "source_path": "e7_ceros_gcp/referencia/exp2/config.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "7fbebaa389deb34511ea13f5402e1ef2ec416ef686fa99d2555fd0f1a2ab7f4c"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/referencia/exp2/fe_imputacion.py",
+      "source_path": "e7_ceros_gcp/referencia/exp2/fe_imputacion.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "c9594b80a8e701995d44b48020da07942a0cc4a4a09bc368d4562894e16b8e93"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/referencia/exp2/seleccion.json",
+      "source_path": "e7_ceros_gcp/referencia/exp2/seleccion.json",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "8950c2cd6806bf2becfe46ea5908ebbfc7ddb6967cd228c7a9fd15756325bf01"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/requirements.txt",
+      "source_path": "e7_ceros_gcp/requirements.txt",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "9740002e9a42d66648c31c8688657ed1a94e1fc767739cd3430aa98fc45e9e32"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/run_gcp.sh",
+      "source_path": "e7_ceros_gcp/run_gcp.sh",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "0eb57657df2eebe8c896d5dbb5aaf79250220fcbcd179fac42ab9da2988c2ba0"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/tests/test_e7.py",
+      "source_path": "e7_ceros_gcp/tests/test_e7.py",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "d1158f45b7cc3a8d6b064eb89bb985aac58f79d0ccbe4adb206c84c3ec0b8246"
+    },
+    {
+      "path": "agustin/e7_ceros_gcp/vendor/plotly.min.js",
+      "source_path": "e7_ceros_gcp/vendor/plotly.min.js",
+      "commit": "236b7873a21e3e039d9be0e18b035abd42c7e009",
+      "repository": "https://github.com/AgustinBerna/experimentos-colaborativos",
+      "git_mode": "100644",
+      "sha256": "419deebe105f4c993feb7e6d1fe94fb1c2f7f98716db5d9b8fe3e37773838898"
+    },
+    {
+      "path": "mica/03_imputar_extra.py",
+      "source_path": "03_imputar_extra.py",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "git_mode": "100644",
+      "sha256": "dc403a67d4098b73c605edeb431633205e3a154e4c5e11c9547e214a3789a2ae"
+    },
+    {
+      "path": "mica/README.md",
+      "source_path": "README.md",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "git_mode": "100644",
+      "sha256": "a3b09630fc14caedaf5166bb4872ce2a0f012a39250a3c064316ab9be88e5c61"
+    },
+    {
+      "path": "mica/exp_missings_marzo_agosto.zip",
+      "source_path": "exp_missings_marzo_agosto.zip",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "git_mode": "100644",
+      "sha256": "53629a210a95b1d207d07bf15ea9f3ef1cff819a6db61c3096a55d07e03cad88"
+    },
+    {
+      "path": "mica/exp_missings_marzo_junio.zip",
+      "source_path": "exp_missings_marzo_junio.zip",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "git_mode": "100644",
+      "sha256": "f01fd9523cc10fddc09b31d6d8f0813bcec5484c13e5be549e56a5b271cb55db"
+    },
+    {
+      "path": "mica/fijar_seleccion_e0.py",
+      "source_path": "fijar_seleccion_e0.py",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "git_mode": "100644",
+      "sha256": "8f84906cc4bd69db7b76fb40102b680d9be8197fdfe0a4d565386b0ae397cdfa"
+    },
+    {
+      "path": "mica/resumen.py",
+      "source_path": "resumen.py",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "git_mode": "100644",
+      "sha256": "b090dc2f2a8b851035af00fa2d49eb2964c2366bbac6ed3ae7f04f8f482759b9"
+    },
+    {
+      "path": "mica/run_extra.sh",
+      "source_path": "run_extra.sh",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "git_mode": "100644",
+      "sha256": "745d220f32cee62b4cc024ad2efe787fa35ae6a90182698a37126b762680bb0c"
+    },
+    {
+      "path": "mica/run_extra_marzo_agosto.sh",
+      "source_path": "run_extra_marzo_agosto.sh",
+      "commit": "b4f92dc83ace1a068393c661ecf71c0e9e32d73a",
+      "repository": "https://github.com/AgustinBerna/experimentos-colab-mica",
+      "git_mode": "100644",
+      "sha256": "b764329dee705fb61d678e166f49d898a880e046c44eb1e142466dbe1c9be4e3"
+    },
+    {
+      "path": "flor/.gitignore",
+      "source_path": ".gitignore",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "0493987a409fb9216276c4f7798637a4fb2fc18552a68879cc0199db128114f6"
+    },
+    {
+      "path": "flor/README.md",
+      "source_path": "README.md",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "c318d528e2023b560631be3f36af5d067081292546dadc149476d63963d10219"
+    },
+    {
+      "path": "flor/analysis/alinear_control_mica.py",
+      "source_path": "analysis/alinear_control_mica.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "019e8389f19d7090da91d9910ed0038aa59b08ecd97d7de47066426e9d50f7fb"
+    },
+    {
+      "path": "flor/analysis/analizar_resultados.py",
+      "source_path": "analysis/analizar_resultados.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "3815f11df2ce809d9d490595f3d94c5d08e47fd23f95e7f5eb22b20d536fabb8"
+    },
+    {
+      "path": "flor/analysis/graficar_resultados.py",
+      "source_path": "analysis/graficar_resultados.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "8254b0349569c84f87efc10c2d04380dc465808f662d6ff7d0298aaa640afa4f"
+    },
+    {
+      "path": "flor/archivo_corrida_original/evidencia/SELECCION_FROZEN.json",
+      "source_path": "archivo_corrida_original/evidencia/SELECCION_FROZEN.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "7967687d26090cfc738c6b7e8703757ab4a9845c9c274ef1a23d361c6289b351"
+    },
+    {
+      "path": "flor/archivo_corrida_original/evidencia/diagnostics/missing_by_month.csv",
+      "source_path": "archivo_corrida_original/evidencia/diagnostics/missing_by_month.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "a446c2eb36cdfb905b77057d439b701f80da6c9d847eaf8843fe5572cb954297"
+    },
+    {
+      "path": "flor/archivo_corrida_original/evidencia/diagnostics/training_medians.json",
+      "source_path": "archivo_corrida_original/evidencia/diagnostics/training_medians.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "fbf574456e051a275115b8937855e74c590066fbb288796da94a9183ddabd722"
+    },
+    {
+      "path": "flor/archivo_corrida_original/evidencia/raw/variables_100pct_ceros.csv",
+      "source_path": "archivo_corrida_original/evidencia/raw/variables_100pct_ceros.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "5861311dcd7a615f7d5ebbe88730a146db6f13abaadea1a7839aa98c236a94af"
+    },
+    {
+      "path": "flor/archivo_corrida_original/evidencia/run_identity.json",
+      "source_path": "archivo_corrida_original/evidencia/run_identity.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "e4dd0f2f16c0f92004d5cd561fba950b1cf83371826fd47ef76485c75f737d7a"
+    },
+    {
+      "path": "flor/archivo_corrida_original/ff_variants.py",
+      "source_path": "archivo_corrida_original/ff_variants.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "3e02719b40975e99d830313904616d7ed7927cdc82391fd9f65711cb3809f878"
+    },
+    {
+      "path": "flor/archivo_corrida_original/outputs/analisis_verificado.json",
+      "source_path": "archivo_corrida_original/outputs/analisis_verificado.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "63c3b5ee87bb0f07e13abbbab946455a6e9c32dda22154d876b1ff6034c3b5d0"
+    },
+    {
+      "path": "flor/archivo_corrida_original/outputs/comparaciones_pareadas.csv",
+      "source_path": "archivo_corrida_original/outputs/comparaciones_pareadas.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "f4ce67c487c64e80b02a003245b520250e167f46e616a84869bd8be8e5edfce8"
+    },
+    {
+      "path": "flor/archivo_corrida_original/outputs/ganancia_por_metodo.png",
+      "source_path": "archivo_corrida_original/outputs/ganancia_por_metodo.png",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "3dc1f5584e22e50bf47eff993127f506a167cc17ff97fdcf30886779df300a5f"
+    },
+    {
+      "path": "flor/archivo_corrida_original/outputs/ganancia_por_metodo.svg",
+      "source_path": "archivo_corrida_original/outputs/ganancia_por_metodo.svg",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "392e6f9f73aa77e10dc1a7f27f6698c86c195c32ae238afbedf7e0e3ef203fcc"
+    },
+    {
+      "path": "flor/archivo_corrida_original/outputs/metricas_por_semilla.csv",
+      "source_path": "archivo_corrida_original/outputs/metricas_por_semilla.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "fa8e36fa3adfd0643df41bced78aa1691d39c6e9a6b08361c4860e90a2eb2f25"
+    },
+    {
+      "path": "flor/archivo_corrida_original/outputs/reproduccion_referencia.csv",
+      "source_path": "archivo_corrida_original/outputs/reproduccion_referencia.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "a0588a6b4b1e58335b731980906d4cb54d372a1daf44e598fca40c5048498495"
+    },
+    {
+      "path": "flor/archivo_corrida_original/outputs/resumen_florencia.csv",
+      "source_path": "archivo_corrida_original/outputs/resumen_florencia.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "534dae1e6710d83160129980c829439a42baa0122231896844ffcc363285b0a2"
+    },
+    {
+      "path": "flor/archivo_corrida_original/outputs/verificacion_datos.json",
+      "source_path": "archivo_corrida_original/outputs/verificacion_datos.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "d0d65864af089cf974999e00abf355e1c6291a24a42002d6491e9265f8f8a24d"
+    },
+    {
+      "path": "flor/archivo_corrida_original/protocol.json",
+      "source_path": "archivo_corrida_original/protocol.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "36c338d2c9152c7da387e75f7611ae78181f3ff6db63d5c6bf7f9dd9dbf43c6b"
+    },
+    {
+      "path": "flor/archivo_corrida_original/test_ff_variants.py",
+      "source_path": "archivo_corrida_original/test_ff_variants.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "2b8b3f3c634dd785e0f97f36fc30e4f83b30acf3e24ce757253aac71ead1ce88"
+    },
+    {
+      "path": "flor/docs/presentacion_y_video.md",
+      "source_path": "docs/presentacion_y_video.md",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "3ab713d837d1394e3e7f881676d3468c040c0f66c8f51ce22f3806ea65b47d9e"
+    },
+    {
+      "path": "flor/docs/publicacion.md",
+      "source_path": "docs/publicacion.md",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "96d67abfb32cf215015932fbc28f7749b3372e4c99d18161f45126ba59ee9ecb"
+    },
+    {
+      "path": "flor/evidencia/mica/03_imputar_extra.py",
+      "source_path": "evidencia/mica/03_imputar_extra.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "dc403a67d4098b73c605edeb431633205e3a154e4c5e11c9547e214a3789a2ae"
+    },
+    {
+      "path": "flor/evidencia/mica/metricas_por_semilla.csv",
+      "source_path": "evidencia/mica/metricas_por_semilla.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "850fa6c5fb331674ace4c1e4e968555be7140840b6b25787394248dc6755dd7d"
+    },
+    {
+      "path": "flor/evidencia/mica/resumen_ensamble.csv",
+      "source_path": "evidencia/mica/resumen_ensamble.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "c1d1906228ef7b9082a427bd0c95c57897572a6c754137741b62a9d995cdc4d1"
+    },
+    {
+      "path": "flor/experiment/01_auditar.py",
+      "source_path": "experiment/01_auditar.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "60b73e51fd5a06e7360437993b5ba3cb9a4a45e19b19b2d07866d57a7c5f7462"
+    },
+    {
+      "path": "flor/experiment/02_particionar.py",
+      "source_path": "experiment/02_particionar.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "5a0a1fb715cd7afe215bd2447d5bfe464e2add8fdccc9f8aa487f602c2bd5a9b"
+    },
+    {
+      "path": "flor/experiment/03_imputar_baseline.py",
+      "source_path": "experiment/03_imputar_baseline.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "05cd7cd164578f5e5c2dfca47c77a0f0dce49be8802aea010d3a257419814e20"
+    },
+    {
+      "path": "flor/experiment/03_imputar_miceforest.py",
+      "source_path": "experiment/03_imputar_miceforest.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "51c1f8fe6df6bd3abf47d9f5a3ee22050c11ae59703c549de422d8a23c1105c7"
+    },
+    {
+      "path": "flor/experiment/03_imputar_multivariada.py",
+      "source_path": "experiment/03_imputar_multivariada.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "c6569e4a015fa03ede0be2575075063f641b18ddab2214e255cd534b3fb18245"
+    },
+    {
+      "path": "flor/experiment/03_imputar_temporal.py",
+      "source_path": "experiment/03_imputar_temporal.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "60548e601e73df5691edf086037aee2e02ddf0e3f90e60608007def4abe87fd1"
+    },
+    {
+      "path": "flor/experiment/03_imputar_univariada.py",
+      "source_path": "experiment/03_imputar_univariada.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "7da0d04587d156f8d76ac06184c0b8af7bf3e6549bd94e39282228d803766f29"
+    },
+    {
+      "path": "flor/experiment/04_modelar_evaluar.py",
+      "source_path": "experiment/04_modelar_evaluar.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "f51a6fd90e9e2d8f5dd93b59af2304cca49d7cfb1e6f01615500d98b6303afcc"
+    },
+    {
+      "path": "flor/experiment/05_estado.py",
+      "source_path": "experiment/05_estado.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "f6e44be06851573513ec255950a8d74e82c4a05e79ba625ba739cb0c30e77df1"
+    },
+    {
+      "path": "flor/experiment/config.json",
+      "source_path": "experiment/config.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "e376f86c27103e0d32c67bdedbd749a205fa5487453da898fe6e7190b24e8e7d"
+    },
+    {
+      "path": "flor/experiment/ff_variants.py",
+      "source_path": "experiment/ff_variants.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "db2977d2bf9871be4063dcf59425bc76e8bcc39981b08abfee3559bbb212e511"
+    },
+    {
+      "path": "flor/experiment/run_pipeline.py",
+      "source_path": "experiment/run_pipeline.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "8fb6a1835e0295426352048c52829fd58c249954e05f85d9a81e8858832648e0"
+    },
+    {
+      "path": "flor/experiment/seleccion.json",
+      "source_path": "experiment/seleccion.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "be509e137eda82a75e983d2ffba19e8c608d8da4eaa9a605ce435016359e89d6"
+    },
+    {
+      "path": "flor/experiment/src/fe_imputacion.py",
+      "source_path": "experiment/src/fe_imputacion.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "bc4923efebf936fd22e59ffb0c7c6e47f050c4be81be56506fdcde76418c5e0e"
+    },
+    {
+      "path": "flor/experiment/src/remote.py",
+      "source_path": "experiment/src/remote.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "11791770297bf06f58e9518041c97dc88141139c499c551a3ef9437201788e5d"
+    },
+    {
+      "path": "flor/experiment/test_ff_variants.py",
+      "source_path": "experiment/test_ff_variants.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "1585d7269f65002d6698e36cfe04c449f492b3d083f94f1aa096cf2b39354fbb"
+    },
+    {
+      "path": "flor/outputs/analisis_verificado.json",
+      "source_path": "outputs/analisis_verificado.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "e226cfdc834220d07ac0587d862016545876d6f20492382231cc0a1d66404b80"
+    },
+    {
+      "path": "flor/outputs/comparaciones_pareadas.csv",
+      "source_path": "outputs/comparaciones_pareadas.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "69bb473b54f7e262d1d3d767cb0ef6486eb5419f106b3ddae49e404533945a0d"
+    },
+    {
+      "path": "flor/outputs/ganancia_por_metodo.png",
+      "source_path": "outputs/ganancia_por_metodo.png",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "38fc437d48fb4b461665ddab9f26ab71c691a6d0b6bdaa22be714aa477bdb881"
+    },
+    {
+      "path": "flor/outputs/ganancia_por_metodo.svg",
+      "source_path": "outputs/ganancia_por_metodo.svg",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "40946b961bda0d1f7a45af4a5679805957fa9bf8defdc0664a6aac64862a7873"
+    },
+    {
+      "path": "flor/outputs/metricas_por_semilla.csv",
+      "source_path": "outputs/metricas_por_semilla.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "c3919dcb2f693a3972f205fbbe92cabcc5d508bb536b3343eb5daed499201c70"
+    },
+    {
+      "path": "flor/outputs/reproduccion_referencia.csv",
+      "source_path": "outputs/reproduccion_referencia.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "a0588a6b4b1e58335b731980906d4cb54d372a1daf44e598fca40c5048498495"
+    },
+    {
+      "path": "flor/outputs/resumen_florencia.csv",
+      "source_path": "outputs/resumen_florencia.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "c9441340d6d27775f8950366dec2ce385a826583b5beff9cfe69d1e8d084a9c7"
+    },
+    {
+      "path": "flor/protocol.json",
+      "source_path": "protocol.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "f7856ea22e29320fa2a2701753471dec62383008be0e9ee0f188ac09b266ded1"
+    },
+    {
+      "path": "flor/reproducir.py",
+      "source_path": "reproducir.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "bba3abd409238172879b15242a84355c8a38448e109df1f3002cfdfd2523bba6"
+    },
+    {
+      "path": "flor/requirements.txt",
+      "source_path": "requirements.txt",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "a1144be25fb68694353b6d2cb32ba5375c66b5b1a3bfec06be1e22bbe897bcce"
+    },
+    {
+      "path": "flor/run_experiment.py",
+      "source_path": "run_experiment.py",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "b9b017916123afcd9c86b791e2f90e6479143e2b686d42b80ecb463683b28a82"
+    },
+    {
+      "path": "flor/upstream/exp_01_imputacion/config.json",
+      "source_path": "upstream/exp_01_imputacion/config.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "e8c038623fa66ed285b14755bd92f7e1e0757713ea804265f9642e7b517eb7a8"
+    },
+    {
+      "path": "flor/upstream/exp_01_imputacion/resultados/metricas_por_semilla_test.csv",
+      "source_path": "upstream/exp_01_imputacion/resultados/metricas_por_semilla_test.csv",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "12fe079a69d2ce9d0bc0d86cdd07a2bf1acf852c231a7a4853ba8d47b71e1552"
+    },
+    {
+      "path": "flor/upstream/exp_01_imputacion/seleccion.json",
+      "source_path": "upstream/exp_01_imputacion/seleccion.json",
+      "commit": "3d911b03b401100aeb4c72b32aec36fe5e59b790",
+      "repository": "https://github.com/AgustinBerna/experimento-colab-flor",
+      "git_mode": "100644",
+      "sha256": "be509e137eda82a75e983d2ffba19e8c608d8da4eaa9a605ce435016359e89d6"
+    }
+  ]
+}

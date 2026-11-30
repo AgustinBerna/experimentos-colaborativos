@@ -1,0 +1,4 @@
+# Publicar tambien resultados y ZIP que ya estaban versionados en las fuentes.
+!codigo/**/*.csv
+!codigo/**/*.html
+!codigo/**/*.zip

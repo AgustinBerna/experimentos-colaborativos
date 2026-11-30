@@ -1,0 +1,32 @@
+{
+  "experiment": "exp_02_indicadores_missing",
+  "methods": [
+    "E0",
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E06",
+    "E7"
+  ],
+  "seeds_per_method": 30,
+  "original_methods_unchanged": true,
+  "baseline_identity_unchanged": true,
+  "new_optimization": false,
+  "e7_identity": "../E7/run_identity.json",
+  "source_zip_sha256": "bbf45ecb398f468b017bbf3a78ef0b60c05f5fd5786ab8ba716dd16dfa996f2d",
+  "published_files_sha256": {
+    "metricas_por_semilla_test.csv": "77dba0b364520ebc0149d1b992dfa4d096d2f5f58a2fc0680c9b5a88d0a35b43",
+    "curvas_por_semilla_test.csv": "18d2d8ab7d89e47b9b22261c7c899e07bbcf9b6f03ef6517ff8e5570db3cfccf",
+    "resumen_ensamble_test.csv": "27d176588bea8cb53e4efcbaa752d43a449721f68614ac78a59528aa22b4995b",
+    "curvas_ensamble_test.csv": "73e35737cfb1d620a7203ed43bbb3d49c8f31f6378f1c4d1a3cba55723d95545",
+    "resumen_dashboard.csv": "affab622ccb242f6413b24b70b3b1e8d5ca1f2d5b060bfaec39e2ed609953321",
+    "porcentaje_na_train_test.csv": "40cf86300d26e1591f9d16a469aef292a2fea105ab7484009d8c11d982650614",
+    "dashboard_comparativo.html": "89bc9d65069690c61439f037d9af69d011b74fa0940d976780a9744bb4af8386"
+  },
+  "original_manifest_archived": "../E7/manifiesto_publicacion_anterior.json",
+  "missing_panel": "150 base variables after original audit, before imputation; train March-August, test October",
+  "wilcoxon": "paired seeds, zsplit, two-sided; Holm seven alternatives per metric; not ensemble significance",
+  "private_predictions_published": false
+}

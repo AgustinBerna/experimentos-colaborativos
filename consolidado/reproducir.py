@@ -246,7 +246,8 @@ def make_figures(out,summary,seed_rows,tests):
 
 def make_dashboard(out,summary,seed_rows,tests,report):
     docs=out/'docs';docs.mkdir(parents=True,exist_ok=True)
-    vendor=out.parent/'vendor/plotly.min.js'
+    vendor=Path(__file__).resolve().parent/'codigo/agustin/e7_ceros_gcp/vendor/plotly.min.js'
+    if not vendor.exists():vendor=out.parent/'vendor/plotly.min.js'
     if not vendor.exists():vendor=out/'e7_ceros_gcp/vendor/plotly.min.js'
     if not vendor.exists():vendor=Path(__file__).resolve().parents[1]/'E7_ceros_GCP/vendor/plotly.min.js'
     payload={'summary':summary,'seeds':[r for rows in seed_rows.values() for r in rows],
